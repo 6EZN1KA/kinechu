@@ -1,0 +1,30 @@
+{
+ "total_triangles": 26516,
+ "parts": {
+  "Frame_BlackPlastic": 1216,
+  "Frame_BlackMetal": 2292,
+  "Frame_Gunmetal": 692,
+  "Frame_LEDRed": 12,
+  "Frame_Orange": 1524,
+  "Frame_ReflectorRed": 12,
+  "Frame_Rubber": 592,
+  "Frame_Silver": 116,
+  "FrontWheel_BlackPlastic": 92,
+  "FrontWheel_BlackMetal": 552,
+  "FrontWheel_Rubber": 2520,
+  "FrontWheel_Silver": 1672,
+  "RearWheel_BlackPlastic": 92,
+  "RearWheel_BlackMetal": 552,
+  "RearWheel_Rubber": 2520,
+  "RearWheel_Silver": 1672,
+  "Steering_BlackPlastic": 2336,
+  "Steering_BlackMetal": 2688,
+  "Steering_Charcoal": 512,
+  "Steering_Gunmetal": 1064,
+  "Steering_LEDWhite": 132,
+  "Steering_Orange": 2700,
+  "Steering_Rubber": 728,
+  "Steering_Screen": 24,
+  "Steering_Silver": 204
+ }
+}
