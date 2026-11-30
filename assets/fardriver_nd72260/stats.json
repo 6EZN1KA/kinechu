@@ -1,0 +1,20 @@
+{
+ "total_triangles": 28876,
+ "max_triangles_per_mesh": 12576,
+ "size_mm_xyz": [
+  175.06,
+  53.55,
+  105.0
+ ],
+ "parts": {
+  "Connector_Green": 1620,
+  "Connector_Tin": 1320,
+  "Cover_Green": 2856,
+  "Fins_Aluminium": 12576,
+  "Heatsink_Aluminium": 8450,
+  "Heatsink_Steel": 2048,
+  "Labels_BrandSticker": 2,
+  "Labels_ModelLabel": 2,
+  "Labels_QCSticker": 2
+ }
+}
