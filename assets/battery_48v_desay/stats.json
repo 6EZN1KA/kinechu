@@ -1,0 +1,29 @@
+{
+ "total_triangles": 10004,
+ "max_triangles_per_mesh": 3482,
+ "case_size_mm_xyz": [
+  296.4,
+  146.4,
+  72.0
+ ],
+ "size_with_leads_mm_xyz": [
+  402.2,
+  146.4,
+  72.06
+ ],
+ "parts": {
+  "Case_BlackOxide": 680,
+  "Case_MattePlastic": 788,
+  "Case_TexturedPlastic": 3482,
+  "Case_Steel": 342,
+  "Connectors_Gold": 184,
+  "Connectors_RedPlastic": 184,
+  "Connectors_Rubber": 484,
+  "Connectors_Yellow": 628,
+  "Labels_BatteryLabel": 2,
+  "Labels_QRSticker": 2,
+  "Leads_RedWire": 416,
+  "Leads_Rubber": 1164,
+  "Leads_BlackWire": 1648
+ }
+}
